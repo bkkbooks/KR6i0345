@@ -1,0 +1,102 @@
+canonical_identifier: bkk:krp/KR6i0345/v1
+canonical_location: https://kanripo.org/bkk/KR6i0345/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 楞伽經玄義
+  identifiers:
+    alt_id:
+    - X17n0328
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X17/X17n0328.xml
+    old_id: X17n0328
+  edition:
+    short: bkk
+editions:
+- short: 卍續
+  label: 卍續
+  source_xml_id: wit.orig
+- short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6i0345_000.yaml, hash: 'sha256:b61ab4e3021bc55d40f3aa799acf61c524591ce82146aa45b017b522cbd20cdb'}
+  - {seq: 1, filename: KR6i0345_001.yaml, hash: 'sha256:35bae35a70da17ec06a970c2957e12300af9ff9e301a87d381b5d85bec495ae3'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6i0345_001.markers.yaml, hash: 'sha256:b10643adc18c8d32f2670cb4e386324412ad039d2acfe8834aae42bf22379c9b'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6i0345_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 11305
+  label: 楞伽阿䟦多羅寶經玄義
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6i0345_X_001-mulu-1
+    span:
+    - body
+    - 11
+    - 11
+  label: 前文
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6i0345_X_001-mulu-2
+    span:
+    - body
+    - 251
+    - 251
+  label: 第一釋名
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6i0345_X_001-mulu-3
+    span:
+    - body
+    - 7738
+    - 7738
+  label: 第二顯體
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6i0345_X_001-mulu-4
+    span:
+    - body
+    - 9896
+    - 9896
+  label: 第三明宗
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6i0345_X_001-mulu-5
+    span:
+    - body
+    - 10323
+    - 10323
+  label: 第四辨用
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6i0345_X_001-mulu-6
+    span:
+    - body
+    - 11115
+    - 11115
+  label: 第五教相
+  type: mulu
+  level: 1
+hash: sha256:5d976f1a1a09ae980bdc1cdc1299f76b549fcd1727e414f64d8ba2344cc9c243
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
